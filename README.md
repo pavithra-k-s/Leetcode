@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/pavithra-k-s/Leetcode/tree/master/0179-largest-number) |
+| [0451-sort-characters-by-frequency](https://github.com/pavithra-k-s/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Greedy
 |  |
 | ------- |
@@ -21,15 +22,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/pavithra-k-s/Leetcode/tree/master/0179-largest-number) |
+| [0451-sort-characters-by-frequency](https://github.com/pavithra-k-s/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0905-sort-array-by-parity](https://github.com/pavithra-k-s/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1122-relative-sort-array](https://github.com/pavithra-k-s/Leetcode/tree/master/1122-relative-sort-array) |
 ## Hash Table
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/pavithra-k-s/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [1122-relative-sort-array](https://github.com/pavithra-k-s/Leetcode/tree/master/1122-relative-sort-array) |
 ## Counting Sort
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/pavithra-k-s/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [1122-relative-sort-array](https://github.com/pavithra-k-s/Leetcode/tree/master/1122-relative-sort-array) |
 ## Quicksort
 |  |
@@ -43,4 +47,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0905-sort-array-by-parity](https://github.com/pavithra-k-s/Leetcode/tree/master/0905-sort-array-by-parity) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/pavithra-k-s/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/pavithra-k-s/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
