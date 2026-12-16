@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/pavithra-k-s/Leetcode/tree/master/0179-largest-number) |
+| [0905-sort-array-by-parity](https://github.com/pavithra-k-s/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1122-relative-sort-array](https://github.com/pavithra-k-s/Leetcode/tree/master/1122-relative-sort-array) |
 ## String
 |  |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/pavithra-k-s/Leetcode/tree/master/0179-largest-number) |
+| [0905-sort-array-by-parity](https://github.com/pavithra-k-s/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1122-relative-sort-array](https://github.com/pavithra-k-s/Leetcode/tree/master/1122-relative-sort-array) |
 ## Hash Table
 |  |
@@ -37,4 +39,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/pavithra-k-s/Leetcode/tree/master/1122-relative-sort-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0905-sort-array-by-parity](https://github.com/pavithra-k-s/Leetcode/tree/master/0905-sort-array-by-parity) |
 <!---LeetCode Topics End-->
