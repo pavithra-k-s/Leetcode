@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/pavithra-k-s/Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/pavithra-k-s/Leetcode/tree/master/0016-3sum-closest) |
 | [0033-search-in-rotated-sorted-array](https://github.com/pavithra-k-s/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/pavithra-k-s/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/pavithra-k-s/Leetcode/tree/master/0035-search-insert-position) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/pavithra-k-s/Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/pavithra-k-s/Leetcode/tree/master/0016-3sum-closest) |
 | [0179-largest-number](https://github.com/pavithra-k-s/Leetcode/tree/master/0179-largest-number) |
 | [0435-non-overlapping-intervals](https://github.com/pavithra-k-s/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/pavithra-k-s/Leetcode/tree/master/0451-sort-characters-by-frequency) |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/pavithra-k-s/Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/pavithra-k-s/Leetcode/tree/master/0016-3sum-closest) |
 | [0125-valid-palindrome](https://github.com/pavithra-k-s/Leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pavithra-k-s/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/pavithra-k-s/Leetcode/tree/master/0344-reverse-string) |
