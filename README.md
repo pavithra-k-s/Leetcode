@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/pavithra-k-s/Leetcode/tree/master/0179-largest-number) |
+| [0344-reverse-string](https://github.com/pavithra-k-s/Leetcode/tree/master/0344-reverse-string) |
 | [0451-sort-characters-by-frequency](https://github.com/pavithra-k-s/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Greedy
 |  |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pavithra-k-s/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0344-reverse-string](https://github.com/pavithra-k-s/Leetcode/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/pavithra-k-s/Leetcode/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/pavithra-k-s/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/pavithra-k-s/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
