@@ -3,6 +3,6 @@ class Solution:
         ans=[]
         for i in nums:
             ans.append(i*i)
-            ans.sort()
+        ans.sort()
         return ans
         
